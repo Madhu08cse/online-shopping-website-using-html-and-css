@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Add to Cart</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Place Your Order</h1>
+
+  <h3>Customer Information</h3>
+  <form>
+    <label>Name:</label><br>
+    <input type="text" required><br><br>
+
+    <label>Email:</label><br>
+    <input type="email" required><br><br>
+
+    <label>Phone Number:</label><br>
+    <input type="tel" required><br><br>
+
+    <hr>
+    <h3>Order Details</h3>
+
+    <label>Select Dress Size:</label><br>
+    <select required>
+      <option value="">--Select--</option>
+      <option value="S">S</option>
+      <option value="M">M</option>
+      <option value="L">L</option>
+    </select><br><br>
+
+    <label>Quantity:</label><br>
+    <input type="number" value="1" required><br><br>
+
+    <hr>
+    <h3>Delivery Information</h3>
+    <input type="radio" name="delivery" checked> Cash on Delivery<br>
+    <input type="radio" name="delivery"> Online Payment<br><br>
+
+    <label>Address:</label><br>
+    <textarea rows="4" cols="40" required></textarea><br><br>
+
+    <button type="submit">Place Order</button>
+    <button type="reset">Cancel</button>
+  </form>
+
+  <br><br>
+  <a href="home page.html">Back to the Home</a>
+
+</body>
+</html>
